@@ -1,0 +1,5 @@
+{
+  "name": "Carrom Team Selector",
+  "description": "Select the best 8 carrom players from a pool through rounds of matches and performance tracking.",
+  "requestFramePermissions": []
+}
